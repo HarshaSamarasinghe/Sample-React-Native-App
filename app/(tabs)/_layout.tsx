@@ -35,6 +35,11 @@ export default function TabLayout() {
                 tabBarIcon: ({color, size}) => <Ionicons name = "book" size={size} color={color}/>,
             }}
         />
+        <Tabs.Screen name="findSkill"
+         options={{
+                tabBarIcon: ({color, size}) => <Ionicons name = "bag" size={size} color={color}/>,
+            }}
+        />
    </Tabs>
   )
 }
